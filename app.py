@@ -664,7 +664,8 @@ def render_precalculus_panel(state: Dict[str, Any]):
         breakpoint_p = p0 * (2.0 - (cap / D0)) if D0 > 0 else 0.0
 
         st.latex(
-            rf"q(p) = \max\left(0, {2*D0} - {slope:.2f}pight), \quad "
+            rf"q(p) = \max\left(0, {2*D0} - {slope:.2f}p
+ight), \quad "
             rf"s(p) = \min({cap}, q(p)), \quad P(p) = p \cdot s(p) - ({f_dol:.2f} + {v_dol:.2f}s(p))"
         )
         st.caption(
@@ -718,7 +719,9 @@ def render_precalculus_panel(state: Dict[str, Any]):
         state["params"]["seasonal_amplitude"] = amp
 
         st.latex(
-            rf"D(t) = {D0}\left(1 + {amp:.2f}\sin\left(rac{{2\pi(t-1)}}{{12}}ight)ight), \quad t \in \{{1, 2, \dots, 12\}}"
+            rf"D(t) = {D0}\left(1 + {amp:.2f}\sin\left(rac{{2\pi(t-1)}}{{12}}
+ight)
+ight), \quad t \in \{{1, 2, \dots, 12\}}"
         )
         st.caption(
             f"Assumed fictional seasonality (period = 12 months): Peak at t=4 gives {D0*(1+amp):.1f} seats; "
